@@ -1,0 +1,6 @@
+# Visual CSL Editor dependencies
+# Install wxPython via your OS package manager, e.g.:
+#   Ubuntu/Debian: sudo apt-get install python3-wxgtk4.0
+#   macOS (Homebrew): pip install wxpython
+#   Windows: pip install wxpython
+lxml>=4.0
